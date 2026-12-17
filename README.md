@@ -5,5 +5,5 @@
 <h2>Kaj sem se naučil</h2>
 <p>Naučil sem se uporabljati html, css ,deliti projekte na githubu, spoznal sem vec o svetu programiranja.</p>
 <h2>Zabavno dejstvo o meni</h2>
-<p>Zelo rad spim na kavču in jem pršut</p>
+<p>Zelo rad spim na kavču in jem pršut🤷‍♂️ </p>
 
